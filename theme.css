@@ -27,6 +27,7 @@ body { background: var(--paper); color: var(--ink); }
 .dialog-actions button,
 .secondary-button { background-color: var(--white); }
 .empty-state { background: #f5fafb; }
+.detail-dialog::backdrop { background: #8076808c; }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
