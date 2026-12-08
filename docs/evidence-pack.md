@@ -17,7 +17,7 @@ Useful links get scattered across chats, browser tabs, and notes; when they are 
 | 4. Prototype | Built the responsive capture flow and four views in plain HTML/CSS/JS: Inbox, Today, Upcoming, Done. Each link accepts context and an optional date. | First prototype is the runnable interface in this repo. No prototype usability session has been conducted. |
 | 5. Build | Implemented local storage, search, date filters, complete/restore/delete, JSON import/export, page-title enhancement, and optional browser notifications. | Records stay in the browser. Optional title and favicon lookups use external services; capture does not depend on either. |
 | 6. Test | On 8 December 2026, `node --check app.js` and `node --check server.js` passed. The local server returned HTTP 200 for `/` and `/app.js`, and HTTP 404 for `/.git/config`. | This is a startup and static-route smoke check, not an end-to-end browser or usability test. Validate on a phone and desktop, including malformed URLs, empty notes, date boundaries, import/export, and browser notification permission. |
-| 7. Launch | Prepared a static runnable release with no build step. Run `node server.js` and open `http://localhost:4173`. README explains privacy and limitations. Two local commits record the implementation and evidence pack. | Not deployed and no public GitHub URL is claimed. The public release still needs repository creation and a chosen hosting destination. |
+| 7. Launch | Prepared a static runnable release with no build step. Run `node server.js` and open `http://localhost:4173`. README explains privacy and limitations. Public source and five commits are at [github.com/rahil512/loop-inbox](https://github.com/rahil512/loop-inbox). | No hosted live URL yet; the local runnable release satisfies the release path for this first version. |
 | 8. Automate | Added opt-in reminders. When permission is granted and the page is open, due and overdue links trigger a browser notification; a per-session set prevents repeat alerts. | This is best-effort foreground automation. Service-worker/background notifications, recurring schedules, and cross-device sync are deliberately outside this first release. Check browser support and reminder expectations with users. |
 
 ## Model and reasoning record
@@ -42,5 +42,5 @@ Useful links get scattered across chats, browser tabs, and notes; when they are 
 - [x] Eight-stage evidence pack with honest evidence status
 - [x] Product limitations and privacy notes
 - [ ] Run the manual validation session and record results
-- [ ] Create the public GitHub repository
+- [x] Create the public GitHub repository with commit history
 - [ ] Publish to a static host and add the live URL
