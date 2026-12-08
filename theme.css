@@ -1,8 +1,8 @@
 /* Calmer light surfaces; dark values are tuned for contrast, not pure black. */
 :root {
   color-scheme: light;
-  --paper: #eef8f9;
-  --white: #fbfdfd;
+  --paper: #fefdf3;
+  --white: #fffef9;
   --ink: #252c28;
   --muted: #7d8780;
   --line: #e2e8e4;
@@ -13,8 +13,8 @@
 }
 
 body { background: var(--paper); color: var(--ink); }
-.sidebar { background: #f7fbfc; }
-.topbar { background: rgb(249 252 252 / 86%); }
+.sidebar { background: #fffef8; }
+.topbar { background: rgb(255 254 249 / 88%); }
 .capture-card,
 .url-row,
 .link-card,
@@ -26,8 +26,8 @@ body { background: var(--paper); color: var(--ink); }
 .detail-dialog,
 .dialog-actions button,
 .secondary-button { background-color: var(--white); }
-.empty-state { background: #f5fafb; }
-.detail-dialog::backdrop { background: #8076808c; }
+.empty-state { background: #fffef8; }
+.detail-dialog::backdrop { background: #20241f55; }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -36,9 +36,9 @@ body { background: var(--paper); color: var(--ink); }
   --ink: #f0edf1;
   --muted: #b4aeb6;
   --line: #48424a;
-  --green: #a4c991;
-  --green-dark: #b0d19e;
-  --green-pale: #2c3a30;
+  --green: #807680;
+  --green-dark: #c0b4c1;
+  --green-pale: #403942;
   --orange: #e6a174;
 }
 
@@ -61,8 +61,8 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .card-domain,
 :root[data-theme="dark"] .due-label,
 :root[data-theme="dark"] .detail-dialog p { color: var(--muted); }
-:root[data-theme="dark"] .nav-item.active { background: var(--green-pale); color: var(--green-dark); }
-:root[data-theme="dark"] .nav-item.active .nav-icon,
+:root[data-theme="dark"] .nav-item.active { background: var(--green); color: #fff; }
+:root[data-theme="dark"] .nav-item.active .nav-icon { color: #fff; }
 :root[data-theme="dark"] .nav-item .nav-icon { color: var(--green); }
 :root[data-theme="dark"] .storage-card,
 :root[data-theme="dark"] .reason-chip { background: #363138; border-color: var(--line); color: #cbc4cd; }
@@ -111,7 +111,7 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .icon-button { background: #38333a; border-color: var(--line); color: var(--green); }
 :root[data-theme="dark"] .avatar { background: #43383f; color: #d6c4cc; }
 :root[data-theme="dark"] .sidebar .nav-item:hover { color: var(--ink); }
-:root[data-theme="dark"] .heading-art .art-orbit { border-color: #405044; }
+:root[data-theme="dark"] .heading-art .art-orbit { border-color: #554c56; }
 :root[data-theme="dark"] .art-arrow { color: var(--green); }
 :root[data-theme="dark"] .toast { background: #f0edf1; color: #242124; }
 
