@@ -118,6 +118,10 @@ body { background: var(--paper); color: var(--ink); }
 :root:not([data-theme="dark"]) .card-actions button:hover { color: var(--green-dark); }
 :root:not([data-theme="dark"]) .secondary-button { border-color: #d8d0d9; }
 :root:not([data-theme="dark"]) .heading-art .art-orbit { border-color: #ded8df; }
+.brand-dot,
+.title-period,
+.storage-icon { color: var(--green-dark); }
+.page-footer i { background: var(--green); }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
