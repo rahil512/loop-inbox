@@ -33,8 +33,8 @@ body { background: var(--paper); color: var(--ink); }
   color-scheme: dark;
   --paper: #242124;
   --white: #2e2a2f;
-  --ink: #f0edf1;
-  --muted: #b4aeb6;
+  --ink: #aba4ab;
+  --muted: #aba4ab;
   --line: #48424a;
   --green: #807680;
   --green-dark: #c0b4c1;
@@ -65,9 +65,9 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .nav-item.active .nav-icon { color: #fff; }
 :root[data-theme="dark"] .nav-item .nav-icon { color: var(--green); }
 :root[data-theme="dark"] .storage-card,
-:root[data-theme="dark"] .reason-chip { background: #363138; border-color: var(--line); color: #cbc4cd; }
+:root[data-theme="dark"] .reason-chip { background: #363138; border-color: var(--line); color: #aba4ab; }
 :root[data-theme="dark"] .profile { border-color: var(--line); }
-:root[data-theme="dark"] .profile b { color: #d4ddd5; }
+:root[data-theme="dark"] .profile b { color: #aba4ab; }
 :root[data-theme="dark"] .saved-status { color: var(--muted); }
 :root[data-theme="dark"] .saved-status i { background: var(--green); }
 :root[data-theme="dark"] .capture-card,
@@ -83,7 +83,7 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .capture-fields input::placeholder,
 :root[data-theme="dark"] .url-row input::placeholder,
 :root[data-theme="dark"] .search-box input::placeholder,
-:root[data-theme="dark"] .capture-top p { color: #98a49b; }
+:root[data-theme="dark"] .capture-top p { color: #aba4ab; }
 :root[data-theme="dark"] .capture-symbol,
 :root[data-theme="dark"] .site-thumb,
 :root[data-theme="dark"] .empty-illustration,
@@ -103,10 +103,10 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .card-actions button,
 :root[data-theme="dark"] .dialog-actions button,
 :root[data-theme="dark"] .secondary-button,
-:root[data-theme="dark"] .filter-menu button { background: #38333a; border-color: var(--line); color: #d0c9d2; }
+:root[data-theme="dark"] .filter-menu button { background: #38333a; border-color: var(--line); color: #aba4ab; }
 :root[data-theme="dark"] .card-actions button:hover,
 :root[data-theme="dark"] .filter-menu button:hover { background: #49404a; color: var(--green); }
-:root[data-theme="dark"] .filter-button { color: #c5cec6; }
+:root[data-theme="dark"] .filter-button { color: #aba4ab; }
 :root[data-theme="dark"] .empty-state { background: #2a272c; border-color: #4a434b; }
 :root[data-theme="dark"] .empty-state p,
 :root[data-theme="dark"] .dialog-row span { color: var(--muted); }
