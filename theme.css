@@ -1,8 +1,8 @@
 /* Calmer light surfaces; dark values are tuned for contrast, not pure black. */
 :root {
   color-scheme: light;
-  --paper: #a9a9a9;
-  --white: #f9f8f9;
+  --paper: #f9f8f9;
+  --white: #a9a9a9;
   --ink: #414044;
   --muted: #615b63;
   --line: #c8c2c9;
