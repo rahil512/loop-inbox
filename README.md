@@ -16,7 +16,7 @@ Then open [http://localhost:4173](http://localhost:4173). Stop the server with `
 
 - Capture an HTTP(S) link with a reason, next action, and reminder date.
 - Keep links in Inbox, Today, Upcoming, or Done, with search and date filters.
-- Switch between the soft mauve-gray (`#F4F0F2`) light theme and Raisin Black (`#242124`) dark theme with mauve-gray (`#807680`) highlights and `#ABA4AB` text; your choice stays in this browser.
+- Switch between the mauve-gray (`#EEEDEE`) light theme and Raisin Black (`#242124`) dark theme with `#ABA4AB` text and accents; your choice stays in this browser.
 - Mark links done, restore them, inspect their context, or remove them.
 - Export and import a JSON backup.
 - Optionally request browser notifications for overdue or due-today links while the app is open.
