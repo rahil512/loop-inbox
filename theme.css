@@ -1,20 +1,20 @@
 /* Calmer light surfaces; dark values are tuned for contrast, not pure black. */
 :root {
   color-scheme: light;
-  --paper: #eeedee;
+  --paper: #a9a9a9;
   --white: #f9f8f9;
-  --ink: #aba4ab;
-  --muted: #aba4ab;
-  --line: #e1dde1;
+  --ink: #414044;
+  --muted: #615b63;
+  --line: #c8c2c9;
   --green: #aba4ab;
-  --green-dark: #aba4ab;
-  --green-pale: #eee9ee;
+  --green-dark: #726974;
+  --green-pale: #e7e1e8;
   --orange: #e68f5c;
 }
 
 body { background: var(--paper); color: var(--ink); }
-.sidebar { background: #faf7f9; }
-.topbar { background: rgb(250 247 249 / 88%); }
+.sidebar { background: #f1eef1; }
+.topbar { background: rgb(241 238 241 / 88%); }
 .capture-card,
 .url-row,
 .link-card,
@@ -26,12 +26,12 @@ body { background: var(--paper); color: var(--ink); }
 .detail-dialog,
 .dialog-actions button,
 .secondary-button { background-color: var(--white); }
-.empty-state { background: #faf7f9; }
+.empty-state { background: #f1eef1; }
 .detail-dialog::backdrop { background: #20241f55; }
-:root:not([data-theme="dark"]) body * { color: #aba4ab; }
+:root:not([data-theme="dark"]) body * { color: #414044; }
 :root:not([data-theme="dark"]) .brand-mark,
 :root:not([data-theme="dark"]) .primary-button { color: #fff; }
-:root:not([data-theme="dark"]) input::placeholder { color: #aba4ab; }
+:root:not([data-theme="dark"]) input::placeholder { color: #615b63; }
 .brand-dot,
 .title-period,
 .nav-icon,
@@ -174,8 +174,6 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .capture-fields input,
 :root[data-theme="dark"] .url-row input,
 :root[data-theme="dark"] .search-box input { color: var(--ink); }
-:root[data-theme="dark"] .date-field,
-:root[data-theme="dark"] .date-field span { color: #aba4ab; }
 :root[data-theme="dark"] .capture-fields input::placeholder,
 :root[data-theme="dark"] .url-row input::placeholder,
 :root[data-theme="dark"] .search-box input::placeholder,
