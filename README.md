@@ -14,17 +14,19 @@ Then open [http://localhost:4173](http://localhost:4173). Stop the server with `
 
 ## What it does
 
-- Capture an HTTP(S) link with a reason, next action, and reminder date.
+- Capture an HTTP(S) link with a reason, next action, and a direct Inbox, Today, Upcoming, or custom-date choice.
 - Keep links in Inbox, Today, Upcoming, or Done, with search and date filters.
-- Switch between the soft light canvas (`#F9F8F9`) with gentle mauve-gray (`#EEEDEE`) cards and Raisin Black (`#242124`) dark theme with mauve (`#ABA4AB`) text and accents; your choice stays in this browser.
+- Switch between the soft light canvas (`#F4F0F2`) with gentle mauve-gray (`#EEEDEE`) cards and Raisin Black (`#242124`) dark theme with mauve (`#ABA4AB`) text and accents; your choice stays in this browser.
 - Mark links done, restore them, inspect their context, or remove them.
-- Export and import a JSON backup.
+- Create and switch between local Work, Private, and custom workspaces. Each keeps a separate link list in this browser; workspaces are not online accounts or synced between devices.
+- Choose whether to fetch page titles separately for each workspace.
+- Export and import a version 2 JSON backup containing all workspaces. Version 1 link-only backups are still supported and import into the active workspace.
 - Optionally request browser notifications for overdue or due-today links while the app is open.
-- Try to fetch page titles after capture. If that optional request fails, the saved link still works.
+- Page-title lookup is off by default. You can opt in from profile settings; capture still works if that request fails.
 
 ## Privacy and limitations
 
-Link data lives in this browser's `localStorage`; it is not sent to a Loop server. Export a backup before clearing browser data or switching browsers. Optional title lookup uses Microlink, and favicons load from Google's favicon service, so those services may receive the page domain. Both are display enhancements; the link still saves if they fail. Notifications are checked while the page is open, not in the background. A date is a lightweight reminder, not a guaranteed alarm.
+Workspace names, preferences, and link data live in this browser's `localStorage`; they are not sent to a Loop server. Each browser profile/device has its own independent workspaces. Export a version 2 backup before clearing browser data or switching browsers. Site initials are generated locally. If you opt in to page-title lookup for a workspace, Microlink receives the full URL of each new link saved there so it can return a title. Notifications are checked while the page is open, not in the background. A date is a lightweight reminder, not a guaranteed alarm.
 
 ## Project evidence
 

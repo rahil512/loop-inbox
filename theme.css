@@ -1,13 +1,13 @@
 /* Calmer light surfaces; dark values are tuned for contrast, not pure black. */
 :root {
   color-scheme: light;
-  --paper: #f9f8f9;
+  --paper: #f4f0f2;
   --white: #eeedee;
   --ink: #414044;
   --muted: #615b63;
   --line: #c8c2c9;
   --green: #aba4ab;
-  --green-dark: #726974;
+  --green-dark: #625a64;
   --green-pale: #e7e1e8;
   --orange: #e68f5c;
 }
@@ -212,6 +212,143 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .heading-art .art-orbit { border-color: #554c56; }
 :root[data-theme="dark"] .art-arrow { color: var(--green); }
 :root[data-theme="dark"] .toast { background: #f0edf1; color: #242124; }
+
+/* Functional controls added to the capture and profile flows. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.profile {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.profile-copy { display: grid; gap: 3px; min-width: 0; }
+.profile-copy b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile-more { margin-left: auto; }
+.profile:hover .profile-more { color: var(--green-dark); }
+.profile:focus-visible,
+.icon-button:focus-visible,
+.avatar:focus-visible,
+.placement-field select:focus-visible,
+.date-field:focus-within,
+.profile-dialog input:focus-visible {
+  outline: 2px solid var(--green-dark);
+  outline-offset: 2px;
+}
+.avatar { background: var(--green-pale); color: var(--green-dark); }
+.placement-field { display: flex; align-items: center; }
+.placement-field select {
+  max-width: 112px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 6px 7px;
+  background: var(--white);
+  color: var(--ink);
+  font: 10px var(--sans);
+  cursor: pointer;
+}
+.date-field { min-height: 28px; padding: 0 3px; border-radius: 4px; }
+.profile-dialog { max-height: calc(100vh - 32px); overflow-y: auto; }
+.profile-dialog h2 { margin: 10px 0 7px; font-size: 20px; }
+.profile-dialog > form > p { margin: 0 0 20px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.profile-field { display: grid; gap: 7px; margin: 16px 0; font-size: 12px; font-weight: 600; }
+.profile-field input,
+.profile-field select {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: var(--white);
+  color: var(--ink);
+  font: 13px var(--sans);
+}
+.profile-field select { cursor: pointer; }
+.profile-presets { display: flex; gap: 8px; margin: 0 0 12px; }
+.profile-presets button {
+  min-height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 10px;
+  background: var(--green-pale);
+  color: var(--green-dark);
+  font: 600 11px var(--sans);
+  cursor: pointer;
+}
+.profile-create-row { display: flex; align-items: end; gap: 8px; }
+.profile-create-row .profile-field { flex: 1; min-width: 0; }
+.profile-create-row .secondary-button { min-height: 40px; margin-bottom: 16px; white-space: nowrap; }
+.setting-toggle { display: flex; gap: 10px; align-items: flex-start; padding: 14px 0; border-top: 1px solid var(--line); }
+.setting-toggle > input { flex: 0 0 auto; width: 16px; height: 16px; margin: 2px 0 0; accent-color: var(--green-dark); }
+.setting-toggle span { display: grid; gap: 5px; }
+.setting-toggle b { font-size: 12px; }
+.setting-toggle small { color: var(--muted); font-size: 11px; line-height: 1.5; }
+.profile-dialog .dialog-actions { margin-top: 12px; }
+.toast {
+  z-index: 20;
+  max-width: calc(100vw - 32px);
+  padding: 14px 20px;
+  border: 1px solid #807680;
+  border-radius: 9px;
+  background: #242124;
+  color: #fefdf3;
+  box-shadow: 0 8px 28px #17141940;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+}
+.toast.in-dialog {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100% - 24px);
+}
+:root:not([data-theme="dark"]) .brand-mark,
+:root:not([data-theme="dark"]) .primary-button,
+:root:not([data-theme="dark"]) .nav-item.active,
+:root:not([data-theme="dark"]) .nav-item.active .nav-icon,
+:root:not([data-theme="dark"]) .capture-symbol { color: #242124; }
+:root:not([data-theme="dark"]) .primary-button { background: var(--green); }
+:root:not([data-theme="dark"]) .primary-button:hover { background: #988f98; }
+:root:not([data-theme="dark"]) .avatar { background: var(--green-pale); color: var(--green-dark); }
+:root:not([data-theme="dark"]) .dialog-actions .done-action { color: #414044; }
+:root:not([data-theme="dark"]) .toast { background: #242124; color: #fefdf3; }
+:root[data-theme="dark"] .brand-mark,
+:root[data-theme="dark"] .primary-button,
+:root[data-theme="dark"] .nav-item.active,
+:root[data-theme="dark"] .nav-item.active .nav-icon,
+:root[data-theme="dark"] .capture-symbol,
+:root[data-theme="dark"] .shortcut { color: #242124; }
+:root[data-theme="dark"] .primary-button:hover { background: #988f98; color: #242124; }
+:root[data-theme="dark"] .profile { color: var(--ink); }
+:root[data-theme="dark"] .placement-field select,
+:root[data-theme="dark"] .profile-field input,
+:root[data-theme="dark"] .profile-field select { background: #38333a; border-color: var(--line); color: var(--ink); }
+:root[data-theme="dark"] .profile-presets button { background: #38333a; border-color: var(--line); color: var(--ink); }
+:root[data-theme="dark"] .profile-dialog > form > p,
+:root[data-theme="dark"] .setting-toggle small { color: var(--muted); }
+:root[data-theme="dark"] .toast { background: #aba4ab; color: #242124; border-color: #807680; }
+
+@media (max-width: 650px) {
+  .placement-field select { max-width: none; min-height: 30px; }
+  .toast { bottom: 76px; width: max-content; }
+  .profile-dialog { padding: 20px; }
+  .profile-create-row { align-items: end; gap: 6px; }
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .theme-transition,
