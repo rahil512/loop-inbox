@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7f2">
+  <meta name="theme-color" content="#f4f6f5">
   <meta name="description" content="Save the links you mean to come back to, with a reason and a next step.">
   <title>Loop — save it with a next step</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body>
   <div class="app-shell">
@@ -31,7 +32,7 @@
     </aside>
 
     <main class="main-content">
-      <header class="topbar"><div class="breadcrumbs">My space <span>/</span> <b id="crumb-view">Inbox</b></div><div class="top-actions"><span class="saved-status"><i></i> Auto-saved</span><button class="icon-button" id="reminder-button" title="Enable browser reminders" aria-label="Enable browser reminders">♧</button><button class="avatar small-avatar">Y</button></div></header>
+      <header class="topbar"><div class="breadcrumbs">My space <span>/</span> <b id="crumb-view">Inbox</b></div><div class="top-actions"><span class="saved-status"><i></i> Auto-saved</span><button class="icon-button" id="theme-button" type="button" title="Use dark theme" aria-label="Use dark theme">☾</button><button class="icon-button" id="reminder-button" title="Enable browser reminders" aria-label="Enable browser reminders">♧</button><button class="avatar small-avatar">Y</button></div></header>
       <section class="page-wrap">
         <div class="heading-row"><div><div class="eyebrow" id="date-label">YOUR PERSONAL LINK LIBRARY</div><h1 id="page-title">Inbox<span class="title-period">.</span></h1><p class="subtitle" id="page-subtitle">Good links deserve a next step. Give yours one.</p></div><div class="heading-art" aria-hidden="true"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-arrow">↗</span><span class="art-spark">✳</span></div></div>
         <section class="capture-card" aria-label="Save a link"><div class="capture-top"><span class="capture-symbol">＋</span><div><b>Catch it before it disappears</b><p>One link, one reason, one next step. That’s enough.</p></div><span class="shortcut">QUICK CAPTURE</span></div><form id="capture-form"><div class="url-row"><span class="url-icon">↗</span><input id="url-input" type="url" placeholder="Paste a link you want to come back to…" required aria-label="Link URL"><button class="primary-button" type="submit">Save link <span>↗</span></button></div><div class="capture-fields"><input id="reason-input" type="text" maxlength="100" placeholder="Why save this? (e.g. try this recipe)" aria-label="Why are you saving this link?"><span class="field-divider"></span><input id="action-input" type="text" maxlength="100" placeholder="Next step (e.g. make it Sunday)" aria-label="What is the next step?"><span class="field-divider"></span><label class="date-field"><span>◷</span><input id="due-input" type="date" aria-label="Reminder date"><span class="date-label" id="due-label">Remind me</span></label></div></form><div class="capture-tip"><span>✳</span> A tiny bit of context now saves a lot of “why did I save this?” later.</div></section>

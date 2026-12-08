@@ -1,12 +1,31 @@
 (() => {
   'use strict';
   const KEY = 'loop.links.v1';
+  const THEME_KEY = 'loop.theme.v1';
   const $ = (selector) => document.querySelector(selector);
   const list = $('#link-list');
   let links = readLinks();
   let view = 'inbox';
   let filter = 'all';
   let toastTimer;
+
+  function setTheme(theme) {
+    const dark = theme === 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    const button = $('#theme-button');
+    button.textContent = dark ? '☼' : '☾';
+    button.title = dark ? 'Use light theme' : 'Use dark theme';
+    button.setAttribute('aria-label', button.title);
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#171d1a' : '#f4f6f5';
+  }
+  let savedTheme = 'light';
+  try { savedTheme = localStorage.getItem(THEME_KEY) || 'light'; } catch { /* Theme still works for this tab. */ }
+  setTheme(savedTheme);
+  $('#theme-button').addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    setTheme(theme);
+    try { localStorage.setItem(THEME_KEY, theme); } catch { /* Keep the selected theme until this tab closes. */ }
+  });
 
   function readLinks() { try { const value = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } }
   function persist() { localStorage.setItem(KEY, JSON.stringify(links)); }

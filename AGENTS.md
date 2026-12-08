@@ -17,5 +17,6 @@ Help one person resume useful saved links without having to remember where they 
 
 - `index.html`: app structure
 - `styles.css`: responsive visual system
+- `theme.css`: cloud-white and dark color themes
 - `app.js`: local data, filters, capture, import/export, optional notifications
 - `docs/evidence-pack.md`: lifecycle evidence and next validation steps
