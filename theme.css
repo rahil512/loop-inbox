@@ -13,8 +13,8 @@
 }
 
 body { background: var(--paper); color: var(--ink); }
-.sidebar { background: #f1eef1; }
-.topbar { background: rgb(241 238 241 / 88%); }
+.sidebar { background: var(--paper); }
+.topbar { background: var(--paper); }
 .capture-card,
 .url-row,
 .link-card,
@@ -26,7 +26,7 @@ body { background: var(--paper); color: var(--ink); }
 .detail-dialog,
 .dialog-actions button,
 .secondary-button { background-color: var(--white); }
-.empty-state { background: #f1eef1; }
+.empty-state { background: var(--white); }
 .detail-dialog::backdrop { background: #20241f55; }
 :root:not([data-theme="dark"]) body * { color: #414044; }
 :root:not([data-theme="dark"]) .brand-mark,
