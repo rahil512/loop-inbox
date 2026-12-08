@@ -4,10 +4,10 @@
 
 ## Run it
 
-No install, account, or build step is required. From this folder, run:
+No install, account, or build step is required. With Node.js installed, run:
 
-```powershell
-py -m http.server 4173
+```sh
+node server.js
 ```
 
 Then open [http://localhost:4173](http://localhost:4173). Stop the server with `Ctrl+C`. You can also open `index.html` directly; browser reminders need `localhost` or HTTPS.
