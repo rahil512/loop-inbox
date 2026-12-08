@@ -1,8 +1,8 @@
 /* Calmer light surfaces; dark values are tuned for contrast, not pure black. */
 :root {
   color-scheme: light;
-  --paper: #fefdf3;
-  --white: #fffef9;
+  --paper: #f4f0f2;
+  --white: #fcfafb;
   --ink: #252c28;
   --muted: #7d8780;
   --line: #e2e8e4;
@@ -13,8 +13,8 @@
 }
 
 body { background: var(--paper); color: var(--ink); }
-.sidebar { background: #fffef8; }
-.topbar { background: rgb(255 254 249 / 88%); }
+.sidebar { background: #faf7f9; }
+.topbar { background: rgb(250 247 249 / 88%); }
 .capture-card,
 .url-row,
 .link-card,
@@ -26,7 +26,7 @@ body { background: var(--paper); color: var(--ink); }
 .detail-dialog,
 .dialog-actions button,
 .secondary-button { background-color: var(--white); }
-.empty-state { background: #fffef8; }
+.empty-state { background: #faf7f9; }
 .detail-dialog::backdrop { background: #20241f55; }
 
 :root[data-theme="dark"] {
