@@ -16,7 +16,7 @@
     button.textContent = dark ? '☼' : '☾';
     button.title = dark ? 'Use light theme' : 'Use dark theme';
     button.setAttribute('aria-label', button.title);
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#171d1a' : '#f4f6f5';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#242124' : '#eef8f9';
   }
   let savedTheme = 'light';
   try { savedTheme = localStorage.getItem(THEME_KEY) || 'light'; } catch { /* Theme still works for this tab. */ }
