@@ -1,14 +1,14 @@
 /* Calmer light surfaces; dark values are tuned for contrast, not pure black. */
 :root {
   color-scheme: light;
-  --paper: #f4f0f2;
-  --white: #fcfafb;
-  --ink: #252c28;
-  --muted: #7d8780;
-  --line: #e2e8e4;
-  --green: #8dbb79;
-  --green-dark: #527b42;
-  --green-pale: #eaf2e8;
+  --paper: #eeedee;
+  --white: #f9f8f9;
+  --ink: #aba4ab;
+  --muted: #aba4ab;
+  --line: #e1dde1;
+  --green: #aba4ab;
+  --green-dark: #aba4ab;
+  --green-pale: #eee9ee;
   --orange: #e68f5c;
 }
 
@@ -28,6 +28,96 @@ body { background: var(--paper); color: var(--ink); }
 .secondary-button { background-color: var(--white); }
 .empty-state { background: #faf7f9; }
 .detail-dialog::backdrop { background: #20241f55; }
+:root:not([data-theme="dark"]) body * { color: #aba4ab; }
+:root:not([data-theme="dark"]) .brand-mark,
+:root:not([data-theme="dark"]) .primary-button { color: #fff; }
+:root:not([data-theme="dark"]) input::placeholder { color: #aba4ab; }
+.brand-dot,
+.title-period,
+.nav-icon,
+.active .nav-icon,
+.storage-icon,
+.card-title:hover,
+.action-text,
+.action-text:before,
+.due-label.today,
+.site-thumb,
+.empty-illustration,
+.secondary-button,
+.dialog-actions .done-action,
+.art-arrow { color: var(--green-dark); }
+.brand-mark,
+.saved-status i,
+.page-footer i { background: var(--green); }
+.nav-item.active,
+.storage-card,
+.reason-chip,
+.site-thumb,
+.capture-symbol,
+.empty-illustration,
+.card-actions button:hover,
+.filter-menu button:hover,
+.dialog-actions .done-action { background: var(--green-pale); }
+.nav-item.active { color: var(--green-dark); }
+.storage-card { border-color: var(--line); }
+.primary-button { background: var(--green); color: #fff; }
+.primary-button:hover { background: var(--green-dark); }
+.link-card:hover { border-color: #c9c1ca; }
+.card-actions button:hover { color: var(--green-dark); }
+.empty-illustration { color: var(--green-dark); }
+.secondary-button { border-color: #d8d0d9; }
+.dialog-actions .done-action { color: var(--green-dark); border-color: #d8d0d9; }
+.heading-art .art-orbit { border-color: #ded8df; }
+:root:not([data-theme="dark"]) .side-label,
+:root:not([data-theme="dark"]) .eyebrow,
+:root:not([data-theme="dark"]) .shortcut,
+:root:not([data-theme="dark"]) .list-caption,
+:root:not([data-theme="dark"]) .page-footer,
+:root:not([data-theme="dark"]) .profile small,
+:root:not([data-theme="dark"]) .nav-item,
+:root:not([data-theme="dark"]) .nav-count,
+:root:not([data-theme="dark"]) .nav-icon,
+:root:not([data-theme="dark"]) .active .nav-icon,
+:root:not([data-theme="dark"]) .storage-icon,
+:root:not([data-theme="dark"]) .icon-button,
+:root:not([data-theme="dark"]) .card-domain,
+:root:not([data-theme="dark"]) .due-label,
+:root:not([data-theme="dark"]) .capture-symbol,
+:root:not([data-theme="dark"]) .card-title:hover,
+:root:not([data-theme="dark"]) .detail-link { color: var(--green-dark); }
+:root:not([data-theme="dark"]) .nav-item.active { background: var(--green-pale); color: var(--green-dark); }
+:root:not([data-theme="dark"]) .h2 span,
+:root:not([data-theme="dark"]) h2 span { background: var(--green-pale); color: var(--green-dark); }
+:root:not([data-theme="dark"]) .action-text,
+:root:not([data-theme="dark"]) .due-label.today,
+:root:not([data-theme="dark"]) .secondary-button,
+:root:not([data-theme="dark"]) .dialog-actions .done-action,
+:root:not([data-theme="dark"]) .art-arrow { color: var(--green-dark); }
+:root:not([data-theme="dark"]) .action-text:before { color: var(--green); }
+:root:not([data-theme="dark"]) .saved-status i,
+:root:not([data-theme="dark"]) .page-footer i,
+:root:not([data-theme="dark"]) .brand-mark { background: var(--green); }
+:root:not([data-theme="dark"]) .brand-dot,
+:root:not([data-theme="dark"]) .title-period { color: var(--green); }
+:root:not([data-theme="dark"]) .storage-card,
+:root:not([data-theme="dark"]) .reason-chip,
+:root:not([data-theme="dark"]) .site-thumb,
+:root:not([data-theme="dark"]) .capture-symbol,
+:root:not([data-theme="dark"]) .empty-illustration,
+:root:not([data-theme="dark"]) .card-actions button:hover,
+:root:not([data-theme="dark"]) .filter-menu button:hover,
+:root:not([data-theme="dark"]) .dialog-actions .done-action { background: var(--green-pale); }
+:root:not([data-theme="dark"]) .storage-card,
+:root:not([data-theme="dark"]) .secondary-button,
+:root:not([data-theme="dark"]) .dialog-actions .done-action { border-color: #d8d0d9; }
+:root:not([data-theme="dark"]) .site-thumb,
+:root:not([data-theme="dark"]) .empty-illustration { color: var(--green-dark); }
+:root:not([data-theme="dark"]) .primary-button { background: var(--green); color: #fff; }
+:root:not([data-theme="dark"]) .primary-button:hover { background: var(--green-dark); }
+:root:not([data-theme="dark"]) .link-card:hover { border-color: #c9c1ca; }
+:root:not([data-theme="dark"]) .card-actions button:hover { color: var(--green-dark); }
+:root:not([data-theme="dark"]) .secondary-button { border-color: #d8d0d9; }
+:root:not([data-theme="dark"]) .heading-art .art-orbit { border-color: #ded8df; }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -36,8 +126,8 @@ body { background: var(--paper); color: var(--ink); }
   --ink: #aba4ab;
   --muted: #aba4ab;
   --line: #48424a;
-  --green: #807680;
-  --green-dark: #c0b4c1;
+  --green: #aba4ab;
+  --green-dark: #aba4ab;
   --green-pale: #403942;
   --orange: #e6a174;
 }
