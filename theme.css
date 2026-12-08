@@ -88,10 +88,14 @@ body { background: var(--paper); color: var(--ink); }
 :root[data-theme="dark"] .site-thumb,
 :root[data-theme="dark"] .empty-illustration,
 :root[data-theme="dark"] h2 span { background: #3a3434; color: var(--green); }
+:root[data-theme="dark"] .capture-symbol { background: var(--green); color: #fff; }
+:root[data-theme="dark"] .shortcut { background: var(--green); color: #fff; }
+:root[data-theme="dark"] .primary-button { background: var(--green); color: #fff; }
+:root[data-theme="dark"] .primary-button:hover { background: #988a98; }
 :root[data-theme="dark"] .capture-tip,
 :root[data-theme="dark"] .page-footer,
 :root[data-theme="dark"] .dialog-row { border-color: var(--line); color: var(--muted); }
-:root[data-theme="dark"] .capture-tip span { color: var(--orange); }
+:root[data-theme="dark"] .capture-tip span { color: #b7aab8; }
 :root[data-theme="dark"] .action-text,
 :root[data-theme="dark"] .due-label.today,
 :root[data-theme="dark"] .detail-link { color: var(--green-dark); }
